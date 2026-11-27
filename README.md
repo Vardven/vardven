@@ -2,7 +2,7 @@
 
 # 你好，我是 Vardven 👋
 
-一名来自中国的自学开发者，喜欢把日常需求做成小工具，再把踩过的坑写成笔记。
+一名业余爱好者，喜欢把日常需求做成小工具，再把踩过的坑写成笔记。
 
 [![个人博客](https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-blog.708808.xyz-2f81f7?style=flat-square&logo=astro&logoColor=white)](https://blog.708808.xyz/)
 [![Telegram](https://img.shields.io/badge/Telegram-%E8%81%94%E7%B3%BB%E6%88%91-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/+gI9gouWYM24wYzA1)
