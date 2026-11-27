@@ -4,6 +4,8 @@
 
 一名业余爱好者，喜欢把日常需求做成小工具，再把踩过的坑写成笔记。
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2600&pause=2000&color=6366F1&center=true&vCenter=true&width=680&lines=%E8%99%BD%E7%84%B6%E6%B2%A1%E6%9C%89%E4%BB%80%E4%B9%88%E7%89%B9%E5%88%AB%E7%9A%84%E4%BA%8B%E6%83%85%EF%BC%8C%E4%BD%86%E5%8F%AA%E8%A6%81%E6%9C%89%E4%BD%A0%E5%9C%A8%E5%B0%B1%E8%B6%B3%E5%A4%9F%E4%BA%86;%E7%9B%B4%E5%88%B0%E7%8E%B0%E5%9C%A8%EF%BC%8C%E4%BD%A0%E4%BE%9D%E7%84%B6%E6%98%AF%E6%88%91%E7%9A%84%E5%85%89;%E4%BD%A0%E5%95%8A%EF%BC%8C%E5%9C%A8%E4%B8%8D%E7%9F%A5%E4%B8%8D%E8%A7%89%E4%B8%AD%EF%BC%8C%E5%B7%B2%E7%BB%8F%E6%88%90%E4%B8%BA%E4%BA%86%E6%88%91%E7%94%9F%E6%B4%BB%E7%9A%84%E5%85%A8%E9%83%A8;%E5%8F%AA%E8%A6%81%E5%92%8C%E4%BD%A0%E8%AF%B4%E8%AF%B4%E8%AF%9D%EF%BC%8C%E6%AF%8F%E4%B8%80%E5%A4%A9%E9%83%BD%E4%BC%9A%E5%8F%98%E5%BE%97%E5%BC%80%E5%BF%83%E4%B8%80%E7%82%B9;%E4%BB%8A%E5%A4%A9%E6%98%AF%E5%B9%B3%E5%87%A1%E6%97%A0%E5%A5%87%E7%9A%84%E4%B8%80%E5%A4%A9%EF%BC%8C%E4%BD%86%E4%B9%9F%E6%98%AF%E7%A8%8D%E5%BE%AE%E6%9C%89%E7%82%B9%E7%BE%8E%E5%A5%BD%E7%9A%84%E4%B8%80%E5%A4%A9" alt="轮播字" />
+
 [![个人博客](https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-blog.708808.xyz-2f81f7?style=flat-square&logo=astro&logoColor=white)](https://blog.708808.xyz/)
 [![Telegram](https://img.shields.io/badge/Telegram-%E8%81%94%E7%B3%BB%E6%88%91-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/+gI9gouWYM24wYzA1)
 [![GitHub](https://img.shields.io/badge/GitHub-Vardven-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Vardven)
