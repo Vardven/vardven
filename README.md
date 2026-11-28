@@ -23,7 +23,6 @@
 | --- | --- |
 | [Clash YML 配置工具](https://github.com/Vardven/node-yml-config-tool) ![Stars](https://img.shields.io/github/stars/Vardven/node-yml-config-tool?style=flat-square) | 把 v2rayN 的单个节点与 Clash 订阅融合成一份配置，也能把订阅节点逐个复制回 v2rayN；网页 / Windows / 安卓三端 |
 | [CF-Pick](https://github.com/Vardven/CF-Pick) ![Stars](https://img.shields.io/github/stars/Vardven/CF-Pick?style=flat-square) | Cloudflare 入口优选测速台：复刻真实回环的 TLS 握手测速，内置 CF 网段校验，一键出 TOP 20 榜单 |
-| [clash-configs](https://github.com/Vardven/clash-configs) | 我自用的 Clash Verge Rev / FlClash 覆写配置：分流规则 + 代理组 |
 | [个人博客](https://blog.708808.xyz/) | 基于 Astro + Mizuki 主题的学习笔记站，托管在 Cloudflare Pages |
 
 ## 技术栈
