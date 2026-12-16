@@ -24,6 +24,7 @@
 | [Clash YML 配置工具](https://github.com/Vardven/node-yml-config-tool) ![Stars](https://img.shields.io/github/stars/Vardven/node-yml-config-tool?style=flat-square) | 把 v2rayN 的单个节点与 Clash 订阅融合成一份配置，也能把订阅节点逐个复制回 v2rayN；网页 / Windows / 安卓三端 |
 | [CF-Pick](https://github.com/Vardven/CF-Pick) ![Stars](https://img.shields.io/github/stars/Vardven/CF-Pick?style=flat-square) | Cloudflare 入口优选测速台：复刻真实回环的 TLS 握手测速，内置 CF 网段校验，一键出 TOP 20 榜单 |
 | [V Tab（微书签管理）](https://github.com/Vardven/v-tab) ![Stars](https://img.shields.io/github/stars/Vardven/v-tab?style=flat-square) | 原创书签导航站（[在线](https://tab.708808.xyz)）：基于 Cloudflare Pages + D1 + KV，带浏览器扩展 |
+| [小米社区任务自动化](https://github.com/Vardven/xiaomi-community-auto) ![Stars](https://img.shields.io/github/stars/Vardven/xiaomi-community-auto?style=flat-square) | 小米社区每日任务自动完成：扫码登录多账号、选定时段内随机执行小程序签到/浏览/拔萝卜；Cloudflare Workers 或 NAS Docker 部署 |
 | [个人博客](https://blog.708808.xyz/) | 基于 Astro + Mizuki 主题的学习笔记站，托管在 Cloudflare Pages |
 
 ## 技术栈
